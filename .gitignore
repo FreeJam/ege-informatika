@@ -1,0 +1,24 @@
+.gradle/
+build/
+app/build/
+local.properties
+.kotlin/
+.idea/
+*.iml
+captures/
+.cxx/
+.DS_Store
+Thumbs.db
+*.jks
+keystore.properties
+
+# Артефакты сборки
+dist/
+*.apk
+*.aab
+*.ap_
+output-metadata.json
+
+# Рабочие каталоги (не часть исходников)
+design/
+lib/

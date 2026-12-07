@@ -1,0 +1,6 @@
+First release.
+
+• Cheat sheets and solution templates for all 27 EGE informatics tasks.
+• Python reference sheets: files, strings, conditions, loops, lists, functions, recursion.
+• Light and dark themes, swipe navigation, adaptive layout.
+• Fully offline, no permissions, no ads.

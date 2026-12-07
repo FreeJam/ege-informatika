@@ -1,0 +1,29 @@
+A study companion for the Russian Unified State Exam (EGE) in informatics: short theory, Python
+solution templates and worked examples for each of the 27 tasks. It works fully offline and asks for
+no permissions at all — no network, no file access.
+
+WHAT IS INSIDE
+
+• Tasks 1–27. Each one has a short explanation, a solution template with code, examples with verified
+  output, and a "things to watch out for" section.
+• Language reference sheets: reading data from a file, strings and slices, Python basics, conditions,
+  while and for loops, lists, functions, recursion.
+• Light and dark themes, swipe navigation, adaptive layout for phones and tablets.
+• Nothing extra: no ads, no data collection, no internet.
+
+WHO IT IS FOR
+
+For students preparing for the EGE in informatics who want proven solution templates at hand instead
+of flipping through notes. Also handy for tutoring sessions.
+
+HOW THE EXAMPLES WORK
+
+Every code snippet is runnable: copy it into an interpreter and you get exactly the output shown in the
+app. All examples are executed by an automated check before a release, so the answers contain no typos.
+
+WHERE THE MATERIAL COMES FROM
+
+The tasks follow the structure and rules of the official FIPI control materials: 27 tasks, 29 primary
+points, 235 minutes. The solutions use open, widely taught techniques.
+
+Send your feedback by email or via the repository issue tracker.
