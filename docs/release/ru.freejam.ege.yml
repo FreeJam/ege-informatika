@@ -1,0 +1,26 @@
+Categories:
+  - Science & Education
+License: GPL-3.0-or-later
+AuthorName: FreeJam
+WebSite: https://github.com/FreeJam/ege-informatika
+SourceCode: https://github.com/FreeJam/ege-informatika
+IssueTracker: https://github.com/FreeJam/ege-informatika/issues
+Changelog: https://github.com/FreeJam/ege-informatika/releases
+
+AutoName: ЕГЭ Информатика 2027
+
+RepoType: git
+Repo: https://github.com/FreeJam/ege-informatika.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 10000
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 10000
