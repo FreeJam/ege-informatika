@@ -63,4 +63,17 @@ scripts/verify_snippets.py  →  216/216 прошли
 
 - Задания 3, 9, 26 в оригинале решаются в Excel — в приложении дана теория и Python-эквивалент.
 - Вкладка «Шаблоны» пока показывает заглушку.
-- Релиз: подпись release-сборки, метаданные F-Droid (fastlane/описание), карточка RuStore.
+
+## Выпуск
+
+| Что | Где |
+|---|---|
+| Репозиторий | https://github.com/FreeJam/ege-informatika |
+| Релиз 1.0.0 с APK | https://github.com/FreeJam/ege-informatika/releases/tag/v1.0.0 |
+| Ключ подписи | `C:/artik/keys/ege-app-release.jks` (RSA 4096, алиас `ege`) |
+| Метаданные магазинов | `fastlane/metadata/android/` |
+| Инструкции | `docs/release/FDROID.md`, `docs/release/RUSTORE.md`, `docs/release/PRIVACY.md` |
+| Рецепт для F-Droid | `docs/release/ru.freejam.ege.yml` |
+
+Схема версий: `versionCode` 10000 = версия 1.00.00, каждая следующая версия +1.
+
