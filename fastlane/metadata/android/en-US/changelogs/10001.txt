@@ -1,0 +1,2 @@
+Interface update: task cards now show the topic, syntax highlighting in code, a copy button,
+a table of contents for each sheet, task search, the filled "Templates" tab and Material icons.

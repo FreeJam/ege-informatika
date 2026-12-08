@@ -6,9 +6,9 @@
 
 | Что | Значение |
 |---|---|
-| Файл | `dist/ege-app-1.0.0.apk` (сборка `app-release.apk`, 8.6 МБ) |
+| Файл | `dist/ege-app-1.1.0.apk` (сборка `app-release.apk`, 12.8 МБ) |
 | Пакет | `ru.freejam.ege` |
-| Версия | 1.0.0, `versionCode` 10000 |
+| Версия | 1.1.0, `versionCode` 10001 |
 | Подпись | релизный ключ `C:/artik/keys/ege-app-release.jks`, алиас `ege`, RSA 4096 |
 
 Требования RuStore к APK: размер до 5 ГБ, подписан цифровым сертификатом, уникальное имя

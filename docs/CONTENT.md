@@ -66,14 +66,25 @@ scripts/verify_snippets.py  →  216/216 прошли
 
 ## Выпуск
 
-| Что | Где |
+| Что | Значение |
 |---|---|
 | Репозиторий | https://github.com/FreeJam/ege-informatika |
-| Релиз 1.0.0 с APK | https://github.com/FreeJam/ege-informatika/releases/tag/v1.0.0 |
+| Релиз 1.1.0 с APK | https://github.com/FreeJam/ege-informatika/releases/tag/v1.1.0 |
 | Ключ подписи | `C:/artik/keys/ege-app-release.jks` (RSA 4096, алиас `ege`) |
 | Метаданные магазинов | `fastlane/metadata/android/` |
 | Инструкции | `docs/release/FDROID.md`, `docs/release/RUSTORE.md`, `docs/release/PRIVACY.md` |
 | Рецепт для F-Droid | `docs/release/ru.freejam.ege.yml` |
 
-Схема версий: `versionCode` 10000 = версия 1.00.00, каждая следующая версия +1.
+Схема версий: `versionCode` 10000 = 1.00.00, 10001 = 1.01.00, каждая следующая версия +1.
+
+## Интерфейс (1.1.0)
+
+- Карточки заданий показывают тему, уровень и время; сетка адаптивная.
+- Подсветка синтаксиса Python в блоках кода, кнопка копирования.
+- Содержание шпаргалки (кнопка со списком) и кнопка «Наверх».
+- Поиск по номеру и теме задания.
+- Вкладка «Шаблоны» наполнена: список заданий с числом разделов и примеров.
+- Иконки вкладок — Material; экран «Профиль» дополнен блоком «О приложении».
+- Системная кнопка «Назад» закрывает открытое задание.
+
 
